@@ -130,8 +130,8 @@ button{font:inherit}
 .skill-group:nth-child(4) .skill-icon{color:#c17a31;background:#fff4e7;border-color:#f4e4d0}
 .skill-group:nth-child(5) .skill-icon{color:#277ba7;background:#eaf6fb;border-color:#d9ecf5}
 .skill-group:nth-child(6) .skill-icon{color:#54748e;background:#edf3f7;border-color:#dde7ee}
-.skill-group h3{font:750 15px var(--display);letter-spacing:-.025em;margin:0 0 9px;color:#243753}
-.skill-group p{color:#708097;font-size:12px;line-height:1.85;margin:0}
+.skill-group h3{font:800 17px var(--display);letter-spacing:-.03em;margin:0 0 9px;color:#203653}
+.skill-group p{color:#52647c;font-size:14px;line-height:1.9;margin:0;letter-spacing:.005em}
 
 /* Projects */
 .projects-section{padding-top:125px}
@@ -264,7 +264,7 @@ button{font:inherit}
   .section-intro>p{margin-top:17px;max-width:100%;font-size:13px}
   .skills-layout{grid-template-columns:1fr;gap:10px;margin-top:26px}
   .skill-group{min-height:0;padding:19px 18px;gap:14px}
-  .skill-group p{font-size:11px}
+  .skill-group p{font-size:13px;line-height:1.85}
   .skill-icon{flex-basis:39px;height:39px}
   .projects-intro{margin-bottom:25px}
   .project-list{grid-template-columns:1fr;gap:11px}
