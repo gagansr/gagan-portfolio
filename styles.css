@@ -30,7 +30,7 @@ button{font:inherit}
 .section-wrap{width:min(1160px,calc(100% - 64px));margin:0 auto}
 .site-header{height:88px;width:min(1240px,calc(100% - 64px));margin:auto;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:10;border-bottom:1px solid rgba(210,220,234,.78)}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-mark,.footer-brand{display:block;width:82px;height:40px;flex:0 0 auto;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}
+.brand-mark,.footer-brand{display:block;width:108px;height:36px;flex:0 0 auto;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}
 .brand-mark svg,.footer-brand svg{display:block;width:100%;height:100%;overflow:visible}
 .brand-mark{transition:transform .2s ease}
 .brand:hover .brand-mark{transform:translateY(-1px)}
@@ -200,7 +200,7 @@ button{font:inherit}
 .orb-a{width:430px;height:430px;right:5%;top:-220px;background:radial-gradient(circle,rgba(113,145,244,.18),transparent 68%)}
 .orb-b{width:390px;height:390px;right:25%;bottom:-300px;background:radial-gradient(circle,rgba(70,186,165,.14),transparent 68%)}
 .site-footer{min-height:104px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.footer-brand{width:68px;height:30px}
+.footer-brand{width:98px;height:32px}
 .site-footer p{color:#7b899d;font-size:11px;margin:0}
 .site-footer p span{margin-left:9px;color:#a1adbd}
 .back-top{color:#71819a;font-size:9px;font-weight:800;letter-spacing:.1em}
@@ -223,7 +223,7 @@ button{font:inherit}
   body{font-size:14px}
   .section-wrap,.metrics-inner{width:calc(100% - 40px)}
   .site-header{width:calc(100% - 40px);height:76px}
-  .brand-mark{width:76px;height:37px}
+  .brand-mark{width:104px;height:35px}
   .menu-toggle{display:flex;flex-direction:column;justify-content:center;gap:6px;width:42px;height:42px;border:1px solid var(--line);background:#fff;border-radius:10px}
   .menu-toggle span{width:17px;height:2px;display:block;margin:0 auto;background:#30435f;transition:transform .2s}
   .menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(4px) rotate(45deg)}
